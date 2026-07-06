@@ -1,0 +1,15 @@
+
+.ward-card {
+border: 20px outset rgb(50, 102, 503);
+text-align: center;
+margin:0 auto;
+}
+.appContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: grid;
+  place-items: center; /* Shorthand for align-items and justify-items */
+  height: 100vh; 
+  
+}
